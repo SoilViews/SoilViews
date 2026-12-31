@@ -10,7 +10,7 @@
     "@mui/material": "^6.5.0",
     "date-fns": "^4.4.0",
     "file-saver": "^2.0.2",
-    "firebase": "^10.14.1",
+    "firebase": "^13.5.1",
     "i18next": "^19.8.2",
     "i18next-http-backend": "^1.0.21",
     "leaflet": "^1.9.4",
